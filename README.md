@@ -35,7 +35,7 @@ Reports mix two kinds of assumption: technical facts an analyst should settle an
 | **Analysts and Managers** | Who places calls best and how much each analyst can finish alone. |
 | **Guided Questions** | Is the analyst making my calls, am I being pulled into technical work, which decisions wait on me, where rework comes from and whether the split shortened sign-off. |
 
-**Screens in the demo:** Overview · This Budget · Manager Queue · Misplaced Calls · Assumption Register · Reports · Analysts and Managers · Definitions and Method
+**Screens in the Demo:** Overview · This Budget · Manager Queue · Misplaced Calls · Assumption Register · Reports · Analysts and Managers · Definitions and Method
 
 ## How It Works
 
@@ -99,4 +99,4 @@ There is no install or build step. All data is embedded in `index.html` and the 
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
