@@ -37,6 +37,16 @@ Reports mix two kinds of assumption: technical facts an analyst should settle an
 
 **Screens in the Demo:** Overview · This Budget · Manager Queue · Misplaced Calls · Assumption Register · Reports · Analysts and Managers · Definitions and Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Calls Placed with the Wrong Owner** | Decision calls placed with the wrong owner, tracked by month. |
+| **Items Needing a Decision** | Open items that need a decision before a report can move on. |
+| **Days from Hand-In to Sign-Off** | How long a report takes from hand-in to sign-off, before and after the split. |
+| **Open Calls by Days Waiting** | Calls waiting in the manager queue, grouped by days waiting and by manager. |
+| **Rework by Report** | Rework on each report before and after the decision split. |
+
 ## How It Works
 
 ```text
